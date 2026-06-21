@@ -1,0 +1,6 @@
+{
+  "name": "Obsidian Map Viewer",
+  "description": "Industrial map viewer with toolbars, collapsible sidebar and color picker",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

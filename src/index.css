@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-industrial-orange: #FA9E05;
+  --color-machinery-blue: #2196F3;
+  --color-danger-red: #FF4B4B;
+  --color-surface-bg: #0B0C0D;
+  --color-surface-card: #1A1D21;
+  --color-surface-panel: #2C3136;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #9BA3AF;
+  
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-sans: 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--color-surface-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  overflow: hidden;
+}
+
+.map-grid {
+  background-size: 50px 50px;
+  background-image: 
+    linear-gradient(to right, rgba(230,240,230,0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(230,240,230,0.02) 1px, transparent 1px);
+  background-color: #2b332b;
+  position: relative;
+}
+
+.map-grid::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: radial-gradient(circle at center, transparent 40%, #0b0c0d 150%);
+  pointer-events: none;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-surface-card);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-panel);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-secondary);
+}
+
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+}
+
+input[type=range]::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+}
